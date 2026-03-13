@@ -1,0 +1,105 @@
+# ============================
+# ENVIRONNEMENTS PYTHON
+# ============================
+env/
+venv/
+.venv/
+env_diabete/
+ENV/
+env*/ 
+*.env
+
+# ============================
+# FICHIERS PYTHON
+# ============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pickle
+*.joblib
+
+# ============================
+# NOTEBOOKS
+# ============================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ============================
+# LOGS & SORTIES
+# ============================
+logs/
+*.log
+*.out
+*.err
+
+# ============================
+# MODELS & CHECKPOINTS
+# ============================
+models/
+checkpoints/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.pb
+*.mlmodel
+
+# ============================
+# DATASETS
+# ============================
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.jsonl
+*.zip
+*.gz
+*.tar
+*.tar.gz
+
+# ============================
+# LIBRAIRIES COMPILÉES
+# ============================
+*.dll
+*.so
+*.dylib
+
+# ============================
+# BUILD / DIST
+# ============================
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ============================
+# OUTILS ML / EXPÉRIMENTATION
+# ============================
+mlruns/
+wandb/
+tensorboard/
+tb_logs/
+ray_results/
+lightning_logs/
+
+# ============================
+# IDE / ÉDITEURS
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================
+# AUTRES
+# ============================
+.DS_Store
+Thumbs.db
